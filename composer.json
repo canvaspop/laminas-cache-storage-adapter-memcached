@@ -8,7 +8,7 @@
     ],
     "license": "BSD-3-Clause",
     "require": {
-        "php": "^7.3"
+        "php": "^7.3 | ^8.0"
     },
     "conflict": {
         "laminas/laminas-cache": "<2.10"
