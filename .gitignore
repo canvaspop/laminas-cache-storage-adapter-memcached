@@ -6,3 +6,4 @@
 /vendor/
 /.phpcs-cache
 /psalm.xml
+.idea
